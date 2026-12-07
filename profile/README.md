@@ -35,4 +35,4 @@ We publish our live 57-jurisdiction incorporation, tax, and governance reference
 
 **Security & Privacy:** All company records, emails, and scanned post are stored in the European Union on Cloudflare; sensitive personal data is encrypted; payments run through Stripe Checkout; staff review every identity and run maker-checker verification on filings.
 
-**Contact:** [support@sidebrief.com](mailto:support@sidebrief.com) · [sidebrief.com](https://sidebrief.com) · [LinkedIn](https://www.linkedin.com/company/sidebrief) · [X (@SidebriefHQ)](https://x.com/SidebriefHQ)
+**Contact:** [support@sidebrief.com](mailto:support@sidebrief.com) · [sidebrief.com](https://sidebrief.com) · [LinkedIn](https://www.linkedin.com/company/sidebriefhq) · [X (@SidebriefHQ)](https://x.com/SidebriefHQ)
